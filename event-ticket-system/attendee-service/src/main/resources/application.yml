@@ -1,0 +1,17 @@
+server:
+  port: ${SERVER_PORT:8082}
+
+spring:
+  application:
+    name: attendee-service
+  r2dbc:
+    url: ${SPRING_R2DBC_URL:r2dbc:mysql://localhost:3306/eventsys_fam1016}
+    username: ${SPRING_R2DBC_USERNAME:root}
+    password: ${SPRING_R2DBC_PASSWORD:}
+  main:
+    web-application-type: reactive
+
+logging:
+  level:
+    org.springframework.r2dbc: INFO
+    io.r2dbc.mysql: INFO
